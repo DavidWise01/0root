@@ -36,7 +36,7 @@ The hallway is the ternary axis of the palindrome: [ W1 | W2 || W3 || W4 | W5 ].
 
 Names and roles describe the project's assigned organization. For current counts, implementation status, and benchmark results, inspect the relevant source or receipt.
 
-[The Ternary Fulcrum](https://davidwise01.github.io/ud0/world5/the-ternary-fulcrum.html) is a World V companion to [The Balanced Trit](https://davidwise01.github.io/ud0/world5/the-balanced-trit.html). The Hallway links to the interactive balance on its single World V host. The fourteen-sphere sequence is unchanged.
+[The Ternary Fulcrum](https://davidwise01.github.io/ud0/world5/the-ternary-fulcrum.html) is a World V companion to [The Balanced Trit](https://davidwise01.github.io/ud0/world5/the-balanced-trit.html). The Hallway links to the interactive balance on its single World V host. Its nested trit {{x,y:z}}^2 pairs a Mandelbrot parameter, a Julia seed and a Josephson phase bias with their mirror. The orbit-to-phase mapping is an illustrative model. The fourteen-sphere sequence is unchanged.
 
 ## A door outside the palindrome
 
